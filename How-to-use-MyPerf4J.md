@@ -19,6 +19,23 @@
         | ProfilingParamsFile | String | No |  | The configuration file performs memory usage tuning by specifying certain method execution time thresholds, such as `/your/path/to/myPerf4J.profilingParams`|
         | ProfilingTimeThreshold | Int | Yes |  | General method execution time threshold in ms |
         | ProfilingOutThresholdCount | Int | Yes |  | The number of times the method execution time threshold is exceeded in a time slice, valid only when RecorderMode=accurate |
+        
+    - About Rough Mode and Accurate Mode
+        - Rough Mode
+            - The accuracy is slightly worse, and it will discard the record whose response time exceeds the specified threshold.
+            - It saves more memory, and only uses array to record response time.
+            - The speed is a little faster.
+            - Default mode.
+        
+        - Accurate Mode
+            - High accuracy, records all response times.
+            - It consumes relatively memory and uses array & Map to record response time.
+            - The speed is slightly slower.
+            - Need to add property RecorderMode=accurate in `/your/path/to/myPerf4J.properties`.
+        
+        - Suggestions
+            - For memory-sensitive or precision applications that are not particularly demanding, Rough Mode is recommended.
+            - The Accurate Mode is recommended for applications that are insensitive to memory and require high accuracy.
 
     - If you want to optimize the memory usage of MyPerf4J, you can specify `ProfilingParamsFile` in `/your/path/to/myPerf4J.properties` and specify the execution time threshold of the specific method in `/your/path/to/myPerf4J.profilingParams`:       
     
@@ -29,44 +46,44 @@
         cn.perf4j.demo.UserServiceImpl.getId2=20:20      
         ```
 
-* If you need to customize performance statistics, you need to add dependencies in the `pom.xml` file and create a new class that implements the PerfStatsProcessor interface.
-    - Add maven dependency in `pom.xml`
+    - If you need to customize performance statistics, you need to add dependencies in the `pom.xml` file and create a new class that implements the PerfStatsProcessor interface.
+        - Add maven dependency in `pom.xml`
+        
+            ```
+            <dependencies>
+                <dependency>
+                    <groupId>MyPerf4J</groupId>
+                    <artifactId>MyPerf4J-Base</artifactId>
+                    <version>${MyPerf4J-version}</version>
+                </dependency>
+            </dependencies>
+            ```
     
-        ```
-        <dependencies>
-            <dependency>
-                <groupId>MyPerf4J</groupId>
-                <artifactId>MyPerf4J-Base</artifactId>
-                <version>${MyPerf4J-version}</version>
-            </dependency>
-        </dependencies>
-        ```
-
-    - Create a new class that implements the PerfStatsProcessor interface.
-    
-        ``` 
-        package cn.perf4j.demo;
+        - Create a new class that implements the PerfStatsProcessor interface.
         
-        import cn.myperf4j.base.PerfStats;
-        import cn.myperf4j.base.PerfStatsFormatter;
-        import cn.myperf4j.base.PerfStatsProcessor;
-        
-        import java.util.List;
-        
-        /**
-         * Created by LinShunkang on 2018/4/9
-         */
-        public class MyPerfStatsProcessor implements PerfStatsProcessor {
-        
-            @Override
-            public void process(List<PerfStats> perfStatsList, long startMillis, long stopMillis) {
-                //You can do anything you want to do :)
-                System.out.println(PerfStatsFormatter.getFormatStr(perfStatsList, startMillis, stopMillis));
+            ``` 
+            package cn.perf4j.demo;
+            
+            import cn.myperf4j.base.PerfStats;
+            import cn.myperf4j.base.PerfStatsFormatter;
+            import cn.myperf4j.base.PerfStatsProcessor;
+            
+            import java.util.List;
+            
+            /**
+             * Created by LinShunkang on 2018/4/9
+             */
+            public class MyPerfStatsProcessor implements PerfStatsProcessor {
+            
+                @Override
+                public void process(List<PerfStats> perfStatsList, long startMillis, long stopMillis) {
+                    //You can do anything you want to do :)
+                    System.out.println(PerfStatsFormatter.getFormatStr(perfStatsList, startMillis, stopMillis));
+                }
+            
             }
-        
-        }
-        ```
-        
+            ```
+            
 * Deploy
     - Add VM options: `-javaagent:/your/path/to/MyPerf4J-ASM.jar`
     - Add VM options: `-DMyPerf4JPropFile=/your/path/to/myPerf4J.properties`, and add properties in `/your/path/to/myPerf4J.properties`
@@ -82,3 +99,4 @@
 * Uninstall
 
     Remove the relevant parameter in the VM startup parameter `-javaagent:/your/path/to/MyPerf4J-ASM.jar` `-DMyPerf4JPropFile=/your/path/to/myPerf4J.properties`. Restart the application to uninstall the tool.
+
