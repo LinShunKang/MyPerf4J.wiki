@@ -1,5 +1,5 @@
 ## Data Collection
-![Markdown](http://i2.bvimg.com/650885/4a7111b84cb4af43.jpg)
+![Markdown](http://i1.bvimg.com/650885/025d9ca4c89ba307.jpg)
 
 ## Data Storage
 ![Markdown](http://i2.bvimg.com/650885/4a95d97c1111e72a.jpg)
