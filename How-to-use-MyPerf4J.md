@@ -20,17 +20,63 @@
         | ProfilingTimeThreshold | Int | Yes |  | General method execution time threshold in ms |
         | ProfilingOutThresholdCount | Int | Yes |  | The number of times the method execution time threshold is exceeded in a time slice, valid only when RecorderMode=accurate |
 
-    - myPerf4J.profilingParams
-       
+    - If you want to optimize the memory usage of MyPerf4J, you can specify `ProfilingParamsFile` in `/your/path/to/myPerf4J.properties` and specify the execution time threshold of the specific method in `/your/path/to/myPerf4J.profilingParams`:       
+    
      ```
      #The format is: fullClassName.methodName=methodExecutionTimeThreshold:numberOfTimesTheMethodExecutionTimeThresholdIsExceeded
     cn.perf4j.demo.UserServiceImpl.getId1=10:10
     cn.perf4j.demo.UserServiceImpl.getId2=20:20
     ```
+
+* If you need to customize performance statistics, you need to add dependencies in the `pom.xml` file and create a new class that implements the PerfStatsProcessor interface.
+    - Add maven dependency in `pom.xml`
+    
+        ```
+        <dependencies>
+            <dependency>
+                <groupId>MyPerf4J</groupId>
+                <artifactId>MyPerf4J-Base</artifactId>
+                <version>${MyPerf4J-version}</version>
+            </dependency>
+        </dependencies>
+        ```
+
+    - Create a new class that implements the PerfStatsProcessor interface.
+    
+        ``` 
+        package cn.perf4j.demo;
+        
+        import cn.myperf4j.base.PerfStats;
+        import cn.myperf4j.base.PerfStatsFormatter;
+        import cn.myperf4j.base.PerfStatsProcessor;
+        
+        import java.util.List;
+        
+        /**
+         * Created by LinShunkang on 2018/4/9
+         */
+        public class MyPerfStatsProcessor implements PerfStatsProcessor {
+        
+            @Override
+            public void process(List<PerfStats> perfStatsList, long startMillis, long stopMillis) {
+                //You can do anything you want to do :)
+                System.out.println(PerfStatsFormatter.getFormatStr(perfStatsList, startMillis, stopMillis));
+            }
+        
+        }
+        ```
         
 * Deploy
     - Add VM options: `-javaagent:/your/path/to/MyPerf4J-ASM.jar`
     - Add VM options: `-DMyPerf4JPropFile=/your/path/to/myPerf4J.properties`, and add properties in `/your/path/to/myPerf4J.properties`
+    - Run your application, then you can see these in log file: 
+
+        ```
+        MyPerf4J Performance Statistics [2018-06-09 16:40:00, 2018-06-09 16:40:30]
+        Api[2/3]                         RPS  Avg(ms)  Min(ms)  Max(ms)   StdDev     Count     TP50     TP90     TP95     TP99    TP999   TP9999  TP99999    TP100
+        UserServiceImpl.getId1       62     4.60        4        5     0.02      1922        5        5        5        5        5        5        5        5
+        UserServiceImpl.getId2       62     0.00        0        0     0.00      1922        0        0        0        0        0        0        0        0
+        ```    
 
 * Uninstall
 
