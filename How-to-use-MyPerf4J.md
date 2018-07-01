@@ -90,10 +90,12 @@
     - Run your application, then you can see these in log file: 
 
         ```
-        MyPerf4J Performance Statistics [2018-06-09 16:40:00, 2018-06-09 16:40:30]
+        2018-07-01 23:40:24.2 [MyPerf4J] INFO RecorderMaintainer.roundRobinProcessor finished!!! cost: 0ms
+        2018-07-01 23:40:24.3 [MyPerf4J] INFO RecorderMaintainer.backgroundProcessor finished!!! cost: 1ms
+        MyPerf4J Performance Statistics [2018-07-01 23:40:23, 2018-07-01 23:40:24]
         Api[2/3]                    RPS  Avg(ms)  Min(ms)  Max(ms)   StdDev     Count     TP50     TP90     TP95     TP99    TP999   TP9999  TP99999    TP100
-        UserServiceImpl.getId1       62     4.60        4        5     0.02      1922        5        5        5        5        5        5        5        5
-        UserServiceImpl.getId2       62     0.00        0        0     0.00      1922        0        0        0        0        0        0        0        0
+        UserServiceImpl.getId1  7454181     0.00        0        0     0.00   7454181        0        0        0        0        0        0        0        0
+        UserServiceImpl.getId2  7454180     0.00        0        0     0.00   7454180        0        0        0        0        0        0        0        0
         ```    
 
 * Uninstall
