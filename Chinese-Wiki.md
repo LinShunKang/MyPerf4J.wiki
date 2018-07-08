@@ -128,10 +128,10 @@ MyPerf4J可以统计以下几个性能指标:
 
 ## MyPerf4J的实现原理
 ### 数据采集
-![Markdown](http://wx4.sinaimg.cn/large/007buN1uly1fsmpjm96dnj31kw0snqaf.jpg)
+![Markdown](http://wx2.sinaimg.cn/large/007buN1uly1ft2tq60aonj31kw0rcai2.jpg)
 
 ### 数据存储
-![Markdown](http://wx3.sinaimg.cn/large/007buN1uly1fsmpg4ud8kj31ku0pwgs3.jpg)
+![Markdown](http://wx4.sinaimg.cn/large/007buN1uly1ft2tqg5ve0j31kw0ofq9v.jpg)
 
 ### 数据处理
-![Markdown](http://wx4.sinaimg.cn/large/007buN1uly1fsmpfzu4fgj31ko13wk1e.jpg)
+![Markdown](http://wx4.sinaimg.cn/large/007buN1uly1ft2tv6xsq0j31kw11uwod.jpg)
