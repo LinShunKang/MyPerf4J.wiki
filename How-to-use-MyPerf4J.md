@@ -9,11 +9,12 @@
         | --- | --- | --- | --- | --- |
         | PerfStatsProcessor | Class | No | cn.myperf4j.core.util.DefaultPerfStatsProcessor | Configure PerfStatsProcessor |
         | RecorderMode | String | No | rough | Configure RecordMode，accurate/rough |
-        | MillTimeSlice | Int | No | 30000 | Configure TimeSlice，time unit: ms，min:30s，max:600s |
+        | MillTimeSlice | Int | No | 30000 | Configure TimeSlice, time unit: ms, min:1s, max:600s |
+        | BackupRecordersCount | Int | No | 1 | Configure BackupRecordersCount, min:1s, max:8. When you need to count a large number of method performance data in a smaller MillTimeSlice, you can configure a larger number|
         | IncludePackages | String | Yes |  | Configure packages to injects，separated with ';' |
         | ExcludePackages | String | No |  | Configure packages not to injects，separated with ';' |
-        | Debug.PrintDebugLog | Boolean | No | false | Configure print debug，true/false |
-        | ExcludeMethods | String | No |  | Configure methods not to injects，separated with ';' |
+        | Debug.PrintDebugLog | Boolean | No | false | Configure print debug, true/false |
+        | ExcludeMethods | String | No |  | Configure methods not to injects, separated with ';' |
         | ExcludePrivateMethod | Boolean | No | true | Configure injects private method or not |
         | ExcludeClassLoaders | String | No |  | Configure ClassLoader not to injects，separated with ';' |
         | ProfilingParamsFile | String | No |  | The configuration file performs memory usage tuning by specifying certain method execution time thresholds, such as `/your/path/to/myPerf4J.profilingParams`|
