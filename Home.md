@@ -1,5 +1,4 @@
 # Welcome to the MyPerf4J wiki!
-## [What is MyPerf4J](https://github.com/ThinkpadNC5/MyPerf4J/wiki/What-is-MyPerf4J)
-## [What can MyPerf4J do](https://github.com/ThinkpadNC5/MyPerf4J/wiki/What-can-MyPerf4J-do)
-## [How to use MyPerf4J](https://github.com/ThinkpadNC5/MyPerf4J/wiki/How-to-use-MyPerf4J)
-## [The implementation of MyPerf4J](https://github.com/ThinkpadNC5/MyPerf4J/wiki/The-implementation-of-MyPerf4J)
+## [English](https://github.com/ThinkpadNC5/MyPerf4J/wiki/English-Wiki)
+## [中文](https://github.com/ThinkpadNC5/MyPerf4J/wiki/%E4%B8%AD%E6%96%87Wiki)
+
