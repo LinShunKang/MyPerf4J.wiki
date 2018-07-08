@@ -7,12 +7,16 @@ MyPerf4J injects the time acquisition program into the bytecode when the JVM sta
 MyPerf4J is designed for high-concurrency and low-latency applications. It consumes very little performance, can be used for a long time, and does not affect the GC.
 
 ## What can MyPerf4J do
-* RPS: Request Per Second
-* RT: Respone Time
-    - Avg, Min, Max, StdDev
+* RPS: Request per second
+* Count: Total requests
+* RT: Response time
+    - Avg: Method average response time
+    - Min: Method minimum response time
+    - Max: Method maximum response time
+    - StdDev: Method standard deviation of response time
     - TP50, TP90, TP95, TP99, TP999, TP9999, TP99999, TP100
         - TP: Top Percentile
-        - TP50: Is a minimum time under which 50% of requests have been served.
+        - TP90: Is a minimum time under which 90% of requests have been served.
 
 ## How to use MyPerf4J
 * Package
