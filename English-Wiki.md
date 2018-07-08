@@ -4,7 +4,7 @@ Committed to becoming a performance monitoring and statistics tool that can be u
 
 MyPerf4J injects the time acquisition program into the bytecode when the JVM starts. The entire process does not need to modify the application source code. The runtime will write data to the log file.
 
-MyPerf4J is designed for large-scale applications. It consumes very little performance, can be used for a long time, and does not affect the GC.
+MyPerf4J is designed for high-concurrency and low-latency applications. It consumes very little performance, can be used for a long time, and does not affect the GC.
 
 ## What can MyPerf4J do
 * RPS: Request Per Second
