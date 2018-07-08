@@ -110,7 +110,7 @@ MyPerf4J可以统计以下几个性能指标:
             
 * 部署
     - 在JVM启动参数里添加: `-javaagent:/your/path/to/MyPerf4J-ASM.jar`
-    - 在JVM启动参数里添加: `-DMyPerf4JPropFile=/your/path/to/myPerf4J.properties`, and add properties in `/your/path/to/myPerf4J.properties`
+    - 在JVM启动参数里添加: `-DMyPerf4JPropFile=/your/path/to/myPerf4J.properties`, 并且在`/your/path/to/myPerf4J.properties`中添加响应的配置
     - 运行你的程序，可以在日志文件中看到以下输出，默认打印到stdout.log: 
 
         ```
