@@ -7,7 +7,7 @@
     
         | Property | Type | Required | Default | Comment |
         | --- | --- | --- | --- | --- |
-        | PerfStatsProcessor | Class | No | cn.myperf4j.core.util.DefaultPerfStatsProcessor | Configure PerfStatsProcessor |
+        | PerfStatsProcessor | Class | No | cn.myperf4j.base.psp.DefaultStdoutProcessor | Configure PerfStatsProcessor |
         | RecorderMode | String | No | rough | Configure RecordMode，accurate/rough |
         | MillTimeSlice | Int | No | 30000 | Configure TimeSlice, time unit: ms, min:1s, max:600s |
         | BackupRecordersCount | Int | No | 1 | Configure BackupRecordersCount, min:1s, max:8. When you need to count a large number of method performance data in a smaller MillTimeSlice, you can configure a larger number|
