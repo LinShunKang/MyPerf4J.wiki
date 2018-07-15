@@ -1,5 +1,5 @@
 ## MyPerf4J 是什么
-一个极快、无侵入的Java方法性能监控和统计工具。受 [perf4j](https://github.com/perf4j/perf4j) and [TProfiler](https://github.com/alibaba/TProfiler)启发而来。
+一个极快、无侵入的Java方法性能监控和统计工具。受 [perf4j](https://github.com/perf4j/perf4j) 和 [TProfiler](https://github.com/alibaba/TProfiler)启发而来。
 
 致力于成为一个可在生产环境长时间运行的性能监控和统计工具。
 
@@ -114,12 +114,10 @@ MyPerf4J可以统计以下几个性能指标:
     - 运行你的程序，可以在日志文件中看到以下输出，默认打印到stdout.log: 
 
         ```
-        2018-07-01 23:40:24.2 [MyPerf4J] INFO RecorderMaintainer.roundRobinProcessor finished!!! cost: 0ms
-        2018-07-01 23:40:24.3 [MyPerf4J] INFO RecorderMaintainer.backgroundProcessor finished!!! cost: 1ms
         MyPerf4J Performance Statistics [2018-07-01 23:40:23, 2018-07-01 23:40:24]
         Api[2/3]                    RPS  Avg(ms)  Min(ms)  Max(ms)   StdDev     Count     TP50     TP90     TP95     TP99    TP999   TP9999  TP99999    TP100
-        UserServiceImpl.getId1  7454181     0.00        0        0     0.00   7454181        0        0        0        0        0        0        0        0
-        UserServiceImpl.getId2  7454180     0.00        0        0     0.00   7454180        0        0        0        0        0        0        0        0
+        DemoServiceImpl.getId1  7454181     0.00        0        0     0.00   7454181        0        0        0        0        0        0        0        0
+        DemoServiceImpl.getId2  7454180     0.00        0        0     0.00   7454180        0        0        0        0        0        0        0        0
         ```    
 
 * 卸载
@@ -129,6 +127,7 @@ MyPerf4J可以统计以下几个性能指标:
 ## MyPerf4J的实现原理
 ### 整体架构
 ![Markdown](https://raw.githubusercontent.com/ThinkpadNC5/Pictures/master/MyPerf4J_%20%E6%95%B4%E4%BD%93%E6%9E%B6%E6%9E%84%E5%9B%BE.jpeg)
+
 ### 数据采集
 ![Markdown](http://wx2.sinaimg.cn/large/007buN1uly1ft2tq60aonj31kw0rcai2.jpg)
 
