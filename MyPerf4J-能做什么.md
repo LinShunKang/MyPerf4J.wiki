@@ -1,4 +1,3 @@
-## MyPerf4J 能做什么
 MyPerf4J可以统计以下几个性能指标: 
 * RPS: 每秒请求数
 * Count: 总请求数
