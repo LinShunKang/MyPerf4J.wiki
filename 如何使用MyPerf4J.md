@@ -1,4 +1,3 @@
-## 如何使用MyPerf4J
 * 打包
     - git clone git@github.com:ThinkpadNC5/MyPerf4J.git
     - mvn clean package
