@@ -1,4 +1,3 @@
-## MyPerf4J的实现原理
 ### 整体架构
 ![Markdown](https://raw.githubusercontent.com/ThinkpadNC5/Pictures/master/MyPerf4J_%20%E6%95%B4%E4%BD%93%E6%9E%B6%E6%9E%84%E5%9B%BE.jpeg)
 
