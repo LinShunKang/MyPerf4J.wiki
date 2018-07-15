@@ -27,33 +27,35 @@ MyPerf4J默认支持使用[InfluxDB](https://portal.influxdata.com/downloads)进
         * 配置logback.xml
         
         ```
-        <appender name="metrics" class="ch.qos.logback.core.rolling.RollingFileAppender">
-            <Append>true</Append>
-            <file>/data/logs/MyPerf4J/metrics.log</file>
-            <encoder>
-                <pattern>%msg%n</pattern>
-                <charset>UTF-8</charset>
-            </encoder>
-            <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
-                <FileNamePattern>/data/logs/MyPerf4J/metrics.log.%d{yyyy-MM-dd}</FileNamePattern>
-                <MaxHistory>7</MaxHistory>
-            </rollingPolicy>
-        </appender>
-        
-        <appender name="metrics-async" class="ch.qos.logback.classic.AsyncAppender">
-            <queueSize>1024</queueSize>
-            <appender-ref ref="metrics"/>
-        </appender>
-        
-        <logger name="cn.myperf4j.ext.psp.InfluxDBLoggerProcessor" additivity="false">
-                <level value="INFO"/>
-                <appender-ref ref="metrics-async"/>
-        </logger>
-        
-        <root>
-            <level value="ERROR"/>
-        </root>
+        <?xml version="1.0" encoding="UTF-8"?>
+        <configuration scan="true" scanPeriod="30 seconds">
+            <appender name="metrics" class="ch.qos.logback.core.rolling.RollingFileAppender">
+                <Append>true</Append>
+                <file>/data/logs/MyPerf4J/metrics.log</file>
+                <encoder>
+                    <pattern>%msg%n</pattern>
+                    <charset>UTF-8</charset>
+                </encoder>
+                <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+                    <FileNamePattern>/data/logs/MyPerf4J/metrics.log.%d{yyyy-MM-dd}</FileNamePattern>
+                    <MaxHistory>7</MaxHistory>
+                </rollingPolicy>
+            </appender>
             
+            <appender name="metrics-async" class="ch.qos.logback.classic.AsyncAppender">
+                <queueSize>1024</queueSize>
+                <appender-ref ref="metrics"/>
+            </appender>
+            
+            <logger name="cn.myperf4j.ext.psp.InfluxDBLoggerProcessor" additivity="false">
+                    <level value="INFO"/>
+                    <appender-ref ref="metrics-async"/>
+            </logger>
+            
+            <root>
+                <level value="ERROR"/>
+            </root>
+        </configuration>
         ```
 
     * 在`MyPerf4JPropFile`配置文件中指定：
