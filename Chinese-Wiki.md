@@ -128,7 +128,7 @@ MyPerf4J可以统计以下几个性能指标:
 
 ## MyPerf4J的实现原理
 ### 整体架构
-![Markdown](https://github.com/ThinkpadNC5/Pictures/blob/master/MyPerf4J_%20%E6%95%B4%E4%BD%93%E6%9E%B6%E6%9E%84%E5%9B%BE.jpeg)
+![Markdown](https://raw.githubusercontent.com/ThinkpadNC5/Pictures/master/MyPerf4J_%20%E6%95%B4%E4%BD%93%E6%9E%B6%E6%9E%84%E5%9B%BE.jpeg)
 ### 数据采集
 ![Markdown](http://wx2.sinaimg.cn/large/007buN1uly1ft2tq60aonj31kw0rcai2.jpg)
 
