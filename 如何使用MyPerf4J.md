@@ -7,7 +7,7 @@
     
         | 属性 | 类型 | 必填 | 默认值 | 说明 |
         | --- | --- | --- | --- | --- |
-        | PerfStatsProcessor | Class | No | cn.myperf4j.core.util.DefaultPerfStatsProcessor | 配置自定义的PerfStatsProcessor |
+        | PerfStatsProcessor | Class | No | cn.myperf4j.base.psp.DefaultStdoutProcessor | 配置自定义的PerfStatsProcessor |
         | RecorderMode | String | No | rough | 配置RecordMode，包含accurate和rough两个模式 |
         | MillTimeSlice | Int | No | 30000 | 配置统计时间片，单位为ms，最小1s，最大600s |
         | BackupRecordersCount | Int | No | 1 | 配置备用Recorders的数量，最小1，最大8；当你的应用程序拥有非常多的方法需要监控并且你配置的MillTimeSlice比较小时，可以适当的提高BackupRecordersCount的数值。|
