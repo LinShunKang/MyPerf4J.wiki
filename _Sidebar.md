@@ -1,5 +1,5 @@
 * [Home](https://github.com/ThinkpadNC5/MyPerf4J/wiki)
-* [[中文文档]]
+* [[Chinese-Doc]]
     * MyPerf4J
         * [[MyPerf4J 是什么]]
         * [[MyPerf4J 能做什么]]
