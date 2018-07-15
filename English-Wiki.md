@@ -125,6 +125,9 @@ MyPerf4J is designed for high-concurrency and low-latency applications. It consu
     Remove the relevant parameter in the VM startup parameter `-javaagent:/your/path/to/MyPerf4J-ASM.jar` `-DMyPerf4JPropFile=/your/path/to/myPerf4J.properties`. Restart the application to uninstall the tool.
 
 ## The implementation of MyPerf4J
+## Architecture
+![Markdown](https://github.com/ThinkpadNC5/MyPerf4J/blob/develop/MyPerf4J_Architecture.jpeg)
+
 ## Data Collection
 ![Markdown](http://wx4.sinaimg.cn/large/007buN1uly1fsmpjm96dnj31kw0snqaf.jpg)
 
