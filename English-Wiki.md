@@ -126,7 +126,7 @@ MyPerf4J is designed for high-concurrency and low-latency applications. It consu
 
 ## The implementation of MyPerf4J
 ## Architecture
-![Markdown](https://github.com/ThinkpadNC5/MyPerf4J/blob/develop/MyPerf4J_Architecture.jpeg)
+![Markdown](https://raw.githubusercontent.com/ThinkpadNC5/Pictures/master/MyPerf4J_Architecture.jpeg)
 
 ## Data Collection
 ![Markdown](http://wx4.sinaimg.cn/large/007buN1uly1fsmpjm96dnj31kw0snqaf.jpg)
