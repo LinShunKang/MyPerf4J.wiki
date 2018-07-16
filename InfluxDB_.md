@@ -3,7 +3,7 @@ MyPerf4J默认支持使用[InfluxDB](https://portal.influxdata.com/downloads)进
 * 通过日志收集器[Telegraf](https://portal.influxdata.com/downloads)从日志文件中读取数据并导入InfluxDB中。
 
 具体步骤如下：
-* 依赖和配置
+* 项目依赖和配置
     * 在pom.xml中添加`MyPerf4J-Extension`依赖
     
         ```
