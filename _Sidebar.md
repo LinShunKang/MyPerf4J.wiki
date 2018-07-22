@@ -1,8 +1,10 @@
 * [Home](https://github.com/ThinkpadNC5/MyPerf4J/wiki)
 * [[Chinese-Doc]]
     * MyPerf4J
+        * [[简介]] 
         * [[背景]] 
         * [[需求]]
+        * [[采集指标]]
         * [[架构]]
         * [[快速启动]]
         * [[配置]]
