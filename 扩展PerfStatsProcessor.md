@@ -1,4 +1,3 @@
-## 扩展PerfStatsProcessor
 PerfStatsProcessor是用于处理MyPerf4J所统计出的性能数据的Processor，通过SPI的方式进行扩展。
 
 如果你想要定制性能统计数据，你需要在`pom.xml`文件中添加依赖，然后创建一个实现了`PerfStatsProcessor`接口的类。
