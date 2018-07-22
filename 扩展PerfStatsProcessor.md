@@ -1,4 +1,3 @@
-## 扩展PerfStatsProcessor
 PerfStatsProcessor是用于处理MyPerf4J所统计出的性能数据的Processor，通过SPI的方式进行扩展。
 
 具体步骤如下:
