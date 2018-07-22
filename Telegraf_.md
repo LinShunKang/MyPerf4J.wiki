@@ -48,3 +48,4 @@ MyPerf4J本身不访问InfluxDB，而是通过把统计数据写入日志文件�
     ```
     
 * 启动 [Telegraf](https://docs.influxdata.com/telegraf/v1.7/introduction/getting-started/)
+* [下一步](https://github.com/ThinkpadNC5/MyPerf4J/wiki/Grafana_)
