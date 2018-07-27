@@ -1,4 +1,4 @@
-MyPerf4J itself does not access InfluxDB, but instead imports statistical data into InfluxDB via Telegraf by writing statistics to the log file.
+> MyPerf4J itself does not access InfluxDB, but instead imports statistical data into InfluxDB via Telegraf by writing statistics to the log file.
 
 Specific steps are as follows:
 * Install [Telegraf](https://docs.influxdata.com/telegraf/v1.7/introduction/installation/)
@@ -48,3 +48,5 @@ Specific steps are as follows:
     ```
     
 * Start [Telegraf](https://docs.influxdata.com/telegraf/v1.7/introduction/getting-started/)
+
+* [Next Step](https://github.com/ThinkpadNC5/MyPerf4J/wiki/Grafana)
