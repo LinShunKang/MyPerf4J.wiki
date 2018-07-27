@@ -8,6 +8,7 @@
 ### [快速启动](https://github.com/ThinkpadNC5/MyPerf4J/wiki/%E5%BF%AB%E9%80%9F%E5%90%AF%E5%8A%A8)
 ### [配置](https://github.com/ThinkpadNC5/MyPerf4J/wiki/%E9%85%8D%E7%BD%AE)
 ### [实现原理](https://github.com/ThinkpadNC5/MyPerf4J/wiki/%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)
+### [扩展](https://github.com/ThinkpadNC5/MyPerf4J/wiki/%E6%89%A9%E5%B1%95)
 
 ## 时序数据库
 ### [InfluxDB](https://github.com/ThinkpadNC5/MyPerf4J/wiki/InfluxDB_)
