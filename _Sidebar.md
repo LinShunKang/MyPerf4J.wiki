@@ -18,10 +18,15 @@
         * [[Grafana_]] 
 * [[English Doc]]
     * MyPerf4J
-        * [[What is MyPerf4J]]
-        * [[What can MyPerf4J do]]
-        * [[How to use MyPerf4J]]
-        * [[The implementation of MyPerf4J]]
+        * [[Introduction]]
+            * [[Background]]
+            * [[Requirements]]
+            * [[Metrics]]
+            * [[Architecture]]
+        * [[Quick start]]
+        * [[Configuration]]
+        * [[Principle]]
+        * [[Extension]]
     * Time Series Database
         * [[InfluxDB]]
     * Log Collector
