@@ -13,8 +13,8 @@ MyPerf4J provides the following Attribute by default to control the behavior of 
 | ExcludePrivateMethod | boolean | No | true | Configure injects private method or not |
 | ExcludeClassLoaders | String | No |  | Configure ClassLoader not to injects，separated with ';' |
 | ProfilingParamsFile | String | No |  | The configuration file performs memory usage tuning by specifying certain method execution time thresholds, such as `/your/path/to/myPerf4J.profilingParams` |
-| ProfilingTimeThreshold | int  | Yes |  | General method execution time threshold in ms |
-| ProfilingOutThresholdCount | int | Yes |  | The number of times the method execution time threshold is exceeded in a time slice, valid only when RecorderMode=accurate |
+| ProfilingTimeThreshold | int  | No | 1000 | General method execution time threshold in ms |
+| ProfilingOutThresholdCount | int | No | 16 | The number of times the method execution time threshold is exceeded in a time slice, valid only when RecorderMode=accurate |
 
 
 
