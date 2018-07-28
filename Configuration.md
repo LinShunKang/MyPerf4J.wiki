@@ -89,7 +89,7 @@ MyPerf4J provides the following Attribute by default to control the behavior of 
 
 ## About Rough Mode and Accurate Mode
 * Rough Mode
-    - The accuracy is slightly worse, and it will discard the record whose response time exceeds the specified threshold.
+    - The accuracy is slightly worse.
     - It saves more memory, and only uses array to record response time.
     - The speed is a little faster.
     - Default mode.
