@@ -1,4 +1,5 @@
-MyPerf4J can count the following performance metrics:
+## MyPerf4J can count the following performance metrics:
+### Method Metrics
 * RPS: Request per second
 * Count: Total requests
 * RT: Response time
@@ -8,4 +9,35 @@ MyPerf4J can count the following performance metrics:
     - StdDev: Method standard deviation of response time
     - TP50, TP90, TP95, TP99, TP999, TP9999, TP99999, TP100
         - TP: Top Percentile
-        - TP90: Is a minimum time under which 90% of requests have been served.
+        - TP90: Is a minimum time under which 90% of requests have been served
+
+### JVM Thread Metrics
+* TotalStarted: The total number of threads created and also started since the Java virtual machine started
+* Active: The current number of live threads including daemon and non-daemon threads
+* Daemon: The current number of live daemon threads
+* Runnable: The current number of runnable threads
+* Blocked: The current number of threads blocked waiting for a monitor lock
+* Waiting: The current number of waiting threads
+* TimedWaiting: The current number of waiting threads with a specified waiting time
+* Terminated: The current number of terminated threads
+* Peak: The peak live thread count since the Java virtual machine started or peak was reset
+* New: The number of threads which has not yet started
+
+### JVM Memory Metrics
+* HeapInit: The amount of heap memory in bytes that the Java virtual initially requests from the operating system for memory management
+* HeapUsed: The amount of used heap memory in bytes
+* HeapCommitted: The amount of heap memory in bytes that is committed the Java virtual machine to use
+* HeapMax: The maximum amount of heap memory in bytes that can used for memory management
+* NonHeapInit: The amount of non-heap memory in bytes that the Java virtual initially requests from the operating system for memory management
+* NonHeapUsed: The amount of used non-heap memory in bytes
+* NonHeapCommitted: The amount of non-heap memory in bytes that is committed the Java virtual machine to use
+* NonHeapMax: The maximum amount of non-heap memory in bytes that can used for memory management
+
+### JVM GC Metrics
+* CollectCount: The total number of collections that have occurred
+* CollectTime: The approximate accumulated collection elapsed in milliseconds
+
+### JVM Class Metrics
+* Total: The total number of classes that have been loaded the Java virtual machine has started execution
+* Loaded: The number of classes that are currently loaded in Java virtual machine
+* Unloaded: The total number of classes unloaded since the Java virtual has started execution
