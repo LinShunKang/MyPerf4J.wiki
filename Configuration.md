@@ -2,7 +2,12 @@ MyPerf4J provides the following Attribute by default to control the behavior of 
 
 | Attribute | Type | Required | 	Default Value | Description |
 | --- | --- | --- | --- | --- |
-| PerfStatsProcessor | Class | No | cn.myperf4j.base.psp.DefaultStdoutProcessor | Configure PerfStatsProcessor |
+| AppName | String | Yes |  | Configure application name |
+| MethodMetricsProcessor | Class | No | cn.myperf4j.base.metric.processor.impl.StdoutMethodMetricProcessor | Configure Method Metrics Processor |
+| ClassMetricsProcessor | Class | No | cn.myperf4j.base.metric.processor.impl.DiscardJvmClassMetricsProcessor | Configure Class Metrics Processor |
+| GCMetricsProcessor | Class | No | cn.myperf4j.base.metric.processor.impl.DiscardJvmGCMetricsProcessor | Configure GC Metrics Processor |
+| MemMetricsProcessor | Class | No | cn.myperf4j.base.metric.processor.impl.DiscardJvmMemoryMetricsProcessor | Configure Memory Metrics Processor |
+| ThreadMetricsProcessor | Class | No | cn.myperf4j.base.metric.processor.impl.DiscardJvmThreadMetricsProcessor | Configure Thread Metrics Processor |
 | RecorderMode | String | No | rough | Configure RecordMode，accurate/rough |
 | MillTimeSlice | int | No | 30000 | Configure TimeSlice, time unit: ms, min:1s, max:600s |
 | BackupRecordersCount | Int | No | 1 |  Configure BackupRecordersCount, min:1s, max:8. When you need to count a large number of method performance data in a smaller MillTimeSlice, you can configure a larger number |
@@ -16,27 +21,17 @@ MyPerf4J provides the following Attribute by default to control the behavior of 
 | ProfilingTimeThreshold | int  | No | 1000 | General method execution time threshold in ms |
 | ProfilingOutThresholdCount | int | No | 16 | The number of times the method execution time threshold is exceeded in a time slice, valid only when RecorderMode=accurate |
 
+## About MetricsProcessor
+> PerfStatsProcessor is a processor for processing the performance data counted by MyPerf4J and is extended by SPI. MyPerf4J currently provides five MetricsProcessor: MethodMetricsProcessor, JvmClassMetricsProcessor, JvmGCMetricsProcessor, JvmMemoryMetricsProcessor and JvmThreadMetricsProcessor.
 
-
-## About PerfStatsProcessor
-> PerfStatsProcessor is a processor for processing the performance data counted by MyPerf4J and is extended by SPI. MyPerf4J currently provides three PerfStatsProcessors by default.
-
-### InfluxDBLoggerProcessor
+### MethodMetricsProcessor
+#### InfluxDBMethodMetricsProcessor
     
 * Specify in the `MyPerf4JPropFile` configuration file:
     ```
-    PerfStatsProcessor=cn.myperf4j.ext.psp.InfluxDBLoggerProcessor
+    MethodMetricsProcessor=cn.myperf4j.ext.metric.processor.influxdb.InfluxDBMethodMetricsProcessor
     ```
-        
-* Add `MyPerf4J-Extension` dependency to pom.xml
-    ```
-    <dependency>
-        <groupId>MyPerf4J</groupId>
-        <artifactId>MyPerf4J-Extension</artifactId>
-        <version>${MyPerf4J-version}</version>
-    </dependency>
-    ```
-    
+
 * Configure the dependency of the log framework such as `Logback`/`Log4j`. Let's configure it with `Logback` as an example.
     - Add `Logback` dependency to pom.xml
         ```
@@ -69,7 +64,7 @@ MyPerf4J provides the following Attribute by default to control the behavior of 
                 <appender-ref ref="metrics"/>
             </appender>
             
-            <logger name="cn.myperf4j.ext.psp.InfluxDBLoggerProcessor" additivity="false">
+            <logger name="cn.myperf4j.ext.metric.processor.influxdb" additivity="false">
                     <level value="INFO"/>
                     <appender-ref ref="metrics-async"/>
             </logger>
@@ -80,11 +75,23 @@ MyPerf4J provides the following Attribute by default to control the behavior of 
         </configuration> 
         ```
 
-### DefaultLoggerProcessor
-> Similar to InfluxDBLoggerProcessor, just modify `PerfStatsProcessor=cn.myperf4j.ext.psp.DefaultLoggerProcessor` and `logger's name`.
+#### LoggerMethodMetricsProcessor
+> Similar to InfluxDBLoggerProcessor, just modify `MethodMetricsProcessor=cn.myperf4j.ext.metric.processor.logger.LoggerMethodMetricsProcessor` and `logger's name`.
 
-### DefaultStdoutProcessor
+#### StdoutMethodMetricProcessor
 > No configuration is required, MyPerf4J uses the processor by default, but it is not recommended to use the processor in a production environment.
+
+### JvmClassMetricsProcessor
+>  MyPerf4J currently provides four JvmClassMetricsProcessor: InfluxDBJvmClassMetricsProcessor, LoggerJvmClassMetricsProcessor, StdoutJvmClassMetricsProcessor and DiscardJvmClassMetricsProcessor.
+
+### JvmGCMetricsProcessor
+> MyPerf4J currently provides four JvmGCMetricsProcessor: InfluxDBJvmGCMetricsProcessor，LoggerJvmGCMetricsProcessor，StdoutJvmGCMetricsProcessor和DiscardJvmGCMetricsProcessor
+
+### JvmMemoryMetricsProcessor
+> MyPerf4J currently provides four JvmMemoryMetricsProcessor: InfluxDBJvmMemoryMetricsProcessor，LoggerJvmMemoryMetricsProcessor，StdoutJvmMemoryMetricsProcessor和DiscardJvmMemoryMetricsProcessor
+
+### JvmThreadMetricsProcessor
+>  MyPerf4J currently provides four JvmThreadMetricsProcessor: InfluxDBJvmThreadMetricsProcessor，LoggerJvmThreadMetricsProcessor，StdoutJvmThreadMetricsProcessor和DiscardJvmThreadMetricsProcessor
 
 
 ## About Rough Mode and Accurate Mode
