@@ -11,6 +11,7 @@ MyPerf4J provides the following Attribute by default to control the behavior of 
 | ThreadMetricsFile | String | No | NULL | Configure the log path of the ThreadMetrics. If the value is NULL, the collected ThreadMetrics are discarded. |
 | RecorderMode | String | No | rough | Configure RecordMode，accurate/rough |
 | MillTimeSlice | int | No | 30000 | Configure TimeSlice, time unit: ms, min:1s, max:600s |
+| ShowMethodParams | boolean | No | false | Config show method params type |
 | BackupRecordersCount | Int | No | 1 |  Configure BackupRecordersCount, min:1s, max:8. When you need to count a large number of method performance data in a smaller MillTimeSlice, you can configure a larger number |
 | IncludePackages | String | Yes |  | Configure packages to injects，separated with ';' |
 | ExcludePackages | String | No |  | Configure packages not to injects，separated with ';' |
