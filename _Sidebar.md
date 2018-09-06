@@ -9,7 +9,6 @@
         * [[快速启动]]
         * [[配置]]
         * [[实现原理]]
-        * [[扩展]]
     * 时序数据库
         * [[InfluxDB_]]
     * 日志收集器
@@ -26,7 +25,6 @@
         * [[Quick start]]
         * [[Configuration]]
         * [[Principle]]
-        * [[Extension]]
     * Time Series Database
         * [[InfluxDB]]
     * Log Collector
