@@ -9,6 +9,7 @@ MyPerf4J provides the following Attribute by default to control the behavior of 
 | GCMetricsFile | String | No | NULL | Configure the log path of the GCMetrics. If the value is NULL, the collected GCMetrics are discarded. |
 | MemMetricsFile | String | No | NULL | Configure the log path of the MemMetrics. If the value is NULL, the collected MemMetrics are discarded. |
 | ThreadMetricsFile | String | No | NULL | Configure the log path of the ThreadMetrics. If the value is NULL, the collected ThreadMetrics are discarded. |
+| LogRollingTimeUnit | String | No | DAILY | Configure the log file scrolling interval, which has three values: MINUTELY, HOURLY, and DAILY. |
 | RecorderMode | String | No | rough | Configure RecordMode，accurate/rough |
 | MillTimeSlice | int | No | 30000 | Configure TimeSlice, time unit: ms, min:1s, max:600s |
 | ShowMethodParams | boolean | No | false | Config show method params type |
