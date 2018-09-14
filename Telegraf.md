@@ -2,7 +2,7 @@
 
 Specific steps are as follows:
 * Install [Telegraf](https://docs.influxdata.com/telegraf/v1.7/introduction/installation/)
-* Configuring /usr/local/etc/influxdb.conf:
+* Configuring /usr/local/etc/telegraf.conf:
 
     ```
     # Global tags can be specified here in key="value" format.
