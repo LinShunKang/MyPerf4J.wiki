@@ -4,11 +4,12 @@ MyPerf4J provides the following Attribute by default to control the behavior of 
 | --- | --- | --- | --- | --- |
 | AppName | String | Yes |  | Configure application name |
 | MetricsProcessorType | int | No | 0 | Configure MetricsProcessors type 0:Output to stdout.log in a standard formatted structure 1:Output to disk in standard formatted structure  2:Output to disk in InfluxDB LineProtocol format |
-| MethodMetricsFile | String | No | /data/logs/MyPerf4J/metrics.log | Configure the log path of the MethodMetrics. If the value is NULL, the collected MethodMetrics are discarded. |
-| ClassMetricsFile | String | No | NULL | Configure the log path of the ClassMetrics. If the value is NULL, the collected ClassMetrics are discarded. |
-| GCMetricsFile | String | No | NULL | Configure the log path of the GCMetrics. If the value is NULL, the collected GCMetrics are discarded. |
-| MemMetricsFile | String | No | NULL | Configure the log path of the MemMetrics. If the value is NULL, the collected MemMetrics are discarded. |
-| ThreadMetricsFile | String | No | NULL | Configure the log path of the ThreadMetrics. If the value is NULL, the collected ThreadMetrics are discarded. |
+| MethodMetricsFile | String | No | /data/logs/MyPerf4J/metrics.log | Configure the log path of the Method Metrics. If the value is NULL, the collected MethodMetrics are discarded. |
+| ClassMetricsFile | String | No | NULL | Configure the log path of the Class Load Metrics. If the value is NULL, the collected Class Load Metrics are discarded. |
+| GCMetricsFile | String | No | NULL | Configure the log path of the GC Metrics. If the value is NULL, the collected GC Metrics are discarded. |
+| MemMetricsFile | String | No | NULL | Configure the log path of the Memory Metrics. If the value is NULL, the collected Memory Metrics are discarded. |
+| BufPoolMetricsFile | String | No | NULL | Configure the log path of the BufferPool Metrics. If the value is NULL, the collected BufferPool Metrics are discarded. |
+| ThreadMetricsFile | String | No | NULL | Configure the log path of the Thread Metrics. If the value is NULL, the collected ThreadMetrics are discarded. |
 | LogRollingTimeUnit | String | No | DAILY | Configure the log file scrolling interval, which has three values: MINUTELY, HOURLY, and DAILY. |
 | RecorderMode | String | No | rough | Configure RecordMode，accurate/rough |
 | MilliTimeSlice | int | No | 30000 | Configure TimeSlice, time unit: ms, min:1s, max:600s |
