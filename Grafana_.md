@@ -1,9 +1,6 @@
 MyPerf4J 提供了以 InfluxDB 为数据源的 Grafana Dashboard:
 * [Method Dashboard](https://grafana.com/dashboards/7766)
-* [JVM Thread Dashboard](https://grafana.com/dashboards/7778)
-* [JVM Memory Dashboard](https://grafana.com/dashboards/7775)
-* [JVM GC Dashboard](https://grafana.com/dashboards/7772)
-* [JVM Class Dashboard](https://grafana.com/dashboards/7769)
+* [JVM Dashboard](https://grafana.com/dashboards/8787)
 
 具体步骤如下:
 * 安装 [Grafana](http://docs.grafana.org/installation/debian/)
