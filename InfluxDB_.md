@@ -1,4 +1,4 @@
-MyPerf4J默认支持使用 [InfluxDB](https://portal.influxdata.com/downloads) 进行数据存储
+MyPerf4J 默认支持使用 [InfluxDB](https://portal.influxdata.com/downloads) 进行数据存储
 
 * MyPerf4J 向用户指定的日志文件中写入 LineProtocol 格式的性能统计数据
 * 通过日志收集器 [Telegraf](https://portal.influxdata.com/downloads) 从日志文件中读取数据并导入 InfluxDB 中。
