@@ -1,4 +1,4 @@
-MyPerf4J提供了以InfluxDB为数据源的Grafana Dashboard:
+MyPerf4J 提供了以 InfluxDB 为数据源的 Grafana Dashboard:
 * [Method Dashboard](https://grafana.com/dashboards/7766)
 * [JVM Thread Dashboard](https://grafana.com/dashboards/7778)
 * [JVM Memory Dashboard](https://grafana.com/dashboards/7775)
