@@ -33,6 +33,12 @@
 * NonHeapCommitted: The amount of non-heap memory in bytes that is committed the Java virtual machine to use
 * NonHeapMax: The maximum amount of non-heap memory in bytes that can used for memory management
 
+### JVM ByteBuff Metrics
+* Name: The name representing this buffer pool
+* Count: An estimate of the number of buffers in the pool
+* MemoryUsed: An estimate of the memory that the Java virtual machine is using for this buffer poo
+* MemoryCapacity: An estimate of the total capacity of the buffers in this pool
+
 ### JVM GC Metrics
 * CollectCount: The total number of collections that have occurred
 * CollectTime: The approximate accumulated collection elapsed in milliseconds
