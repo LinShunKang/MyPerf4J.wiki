@@ -43,6 +43,7 @@ Specific steps are as follows:
       files = ["/data/logs/MyPerf4J/metrics.log"]
       from_beginning = false
       pipe = false
+      ## Method used to watch for file updates.  Can be either "inotify" or "poll".
       watch_method = "inotify"
       data_format = "influx"
     ```
