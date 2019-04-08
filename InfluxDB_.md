@@ -4,7 +4,7 @@ MyPerf4J 默认支持使用 [InfluxDB](https://portal.influxdata.com/downloads) 
 * 通过日志收集器 [Telegraf](https://portal.influxdata.com/downloads) 从日志文件中读取数据并导入 InfluxDB 中。
 
 具体步骤如下：
-* 配置 `MetricsProcessorType=2`
+* 修改 `MyPerf4JPropFile ` 配置文件，把 `MetricsProcessorType` 配置为 2
 * InfluxDB
     * 安装 [InfluxDB](https://docs.influxdata.com/influxdb/v1.6/introduction/installation/)
     * 启动 [InfluxDB](https://docs.influxdata.com/influxdb/v1.6/introduction/getting-started/)
