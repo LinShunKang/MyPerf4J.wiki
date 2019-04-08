@@ -1,6 +1,7 @@
 > MyPerf4J 本身不访问 InfluxDB，而是通过把统计数据写入日志文件中，通过 [Telegraf](https://docs.influxdata.com/telegraf/v1.7/) 把统计数据导入 InfluxDB 中。
 
 步骤如下:
+* 修改 `MyPerf4JPropFile ` 配置文件，把 `MetricsProcessorType` 配置为 2
 * 安装 [Telegraf](https://docs.influxdata.com/telegraf/v1.7/introduction/installation/)
 * 配置 /usr/local/etc/telegraf.conf
 
