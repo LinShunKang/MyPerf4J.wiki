@@ -6,6 +6,6 @@ MyPerf4J 默认支持使用 [InfluxDB](https://portal.influxdata.com/downloads) 
 具体步骤如下：
 * 修改 `MyPerf4JPropFile ` 配置文件，把 `MetricsProcessorType` 配置为 2
 * InfluxDB
-    * 安装 [InfluxDB](https://docs.influxdata.com/influxdb/v1.6/introduction/installation/)
-    * 启动 [InfluxDB](https://docs.influxdata.com/influxdb/v1.6/introduction/getting-started/)
+    * 安装 [InfluxDB](https://docs.influxdata.com/influxdb/v1.7/introduction/installation/)
+    * 启动 [InfluxDB](https://docs.influxdata.com/influxdb/v1.7/introduction/getting-started/)
 * [下一步](https://github.com/ThinkpadNC5/MyPerf4J/wiki/Telegraf_)
