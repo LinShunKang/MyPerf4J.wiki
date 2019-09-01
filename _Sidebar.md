@@ -24,8 +24,8 @@
             * [[Metrics]]
             * [[Architecture]]
         * [[Configuration]]
-        * [[Overhead]]
         * [[Principle]]
+        * [[Overhead]]
     * Time Series Database
         * [[InfluxDB]]
     * Log Collector
