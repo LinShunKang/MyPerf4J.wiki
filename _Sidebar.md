@@ -26,6 +26,7 @@
             * [[Architecture]]
         * [[Quick start]]
         * [[Configuration]]
+        * [[Overhead]]
         * [[Principle]]
     * Time Series Database
         * [[InfluxDB]]
