@@ -8,6 +8,7 @@
 ### [快速启动](https://github.com/ThinkpadNC5/MyPerf4J/wiki/%E5%BF%AB%E9%80%9F%E5%90%AF%E5%8A%A8)
 ### [配置](https://github.com/ThinkpadNC5/MyPerf4J/wiki/%E9%85%8D%E7%BD%AE)
 ### [实现原理](https://github.com/ThinkpadNC5/MyPerf4J/wiki/%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)
+### [性能开销](https://github.com/LinShunKang/MyPerf4J/wiki/%E6%80%A7%E8%83%BD%E5%BC%80%E9%94%80)
 ### [常见问题](https://github.com/LinShunKang/MyPerf4J/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
 ## 时序数据库
