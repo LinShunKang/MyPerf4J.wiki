@@ -23,7 +23,6 @@
             * [[Requirements]]
             * [[Metrics]]
             * [[Architecture]]
-        * [[Quick start]]
         * [[Configuration]]
         * [[Overhead]]
         * [[Principle]]
