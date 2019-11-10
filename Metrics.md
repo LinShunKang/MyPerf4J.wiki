@@ -11,6 +11,13 @@
         - TP: Top Percentile
         - TP90: Is a minimum time under which 90% of requests have been served
 
+### JVM GC Metrics
+* YoungGcCount: The number of Young Generation collections that have occurred in one time slice 
+* YoungGcTime: Cumulative Young Generation collection time in one time slice
+* AvgYoungGcTime: YoungGC average time in one time slice
+* FullGcCount: The number of Old Generation collections that have occurred in one time slice
+* FullGcTime: Cumulative Old Generation collection time in one time slice
+
 ### JVM Thread Metrics
 * TotalStarted: The total number of threads created and also started since the Java virtual machine started
 * Active: The current number of live threads including daemon and non-daemon threads
@@ -39,11 +46,16 @@
 * MemoryUsed: An estimate of the memory that the Java virtual machine is using for this buffer poo
 * MemoryCapacity: An estimate of the total capacity of the buffers in this pool
 
-### JVM GC Metrics
-* CollectCount: The total number of collections that have occurred
-* CollectTime: The approximate accumulated collection elapsed in milliseconds
-
 ### JVM Class Metrics
 * Total: The total number of classes that have been loaded the Java virtual machine has started execution
 * Loaded: The number of classes that are currently loaded in Java virtual machine
 * Unloaded: The total number of classes unloaded since the Java virtual has started execution
+
+### JVM Compilation Metrics
+* Time: The elapsed compilation time in one time slice 
+* TotalTime: The approximate accumlated elapsed time (in milliseconds) spent in compilation
+
+### JVM FileDescriptor Metrics
+* OpenCount: The number of open file descriptor
+* OpenPercent: The number of open file descriptor as a percentage of the maximum number of file descriptor
+
