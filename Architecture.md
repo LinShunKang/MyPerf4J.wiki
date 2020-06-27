@@ -1,4 +1,7 @@
-The overall architecture of MyPerf4J is shown below：
+MyPerf4J supports two deployment structures:
+* 3.x
+![Markdown](https://raw.githubusercontent.com/LinShunKang/Objects/master/images/MyPerf4J_Architecture_EN_3.0.png)
+* 3.x and before
 ![Markdown](https://raw.githubusercontent.com/ThinkpadNC5/Pictures/master/MyPerf4J_ArchitectureV2.jpeg)
 
 Specification of Component's Role
@@ -20,4 +23,4 @@ Component relationship
 The advantages of doing this are as follows:
 * Keep MyPerf4J streamlined
 * Robustness, whether Collector, Storage or Dashboard crashed, does not affect data acquisition of MyPerf4J, nor does it lose data collected.
-* Diversity, Collector can be Telegraf or Filebeat; Storage can be either InfluxDB or Elasticsearch; Dashboard can be Grafana or Chronograf.
+* Diversity, Collector can be Telegraf or Filebeat; Storage can be either InfluxDB or OpenTSDB; Dashboard can be Grafana or Chronograf.
