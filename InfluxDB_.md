@@ -9,7 +9,7 @@ MyPerf4J 默认支持使用 [InfluxDB](https://portal.influxdata.com/downloads) 
 * InfluxDB
     * 安装 [InfluxDB](https://docs.influxdata.com/influxdb/v1.7/introduction/installation/)
     * 启动 [InfluxDB](https://docs.influxdata.com/influxdb/v1.7/introduction/getting-started/)
-* [下一步](https://github.com/ThinkpadNC5/MyPerf4J/wiki/Telegraf_)
+* [下一步](https://github.com/LinShunKang/MyPerf4J/wiki/Grafana_)
 
 
 ***
