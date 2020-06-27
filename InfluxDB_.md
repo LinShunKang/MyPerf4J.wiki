@@ -2,6 +2,7 @@ MyPerf4J 默认支持使用 [InfluxDB](https://portal.influxdata.com/downloads) 
 
 ### 3.x 
 * MyPerf4J 向用户指定的 InfluxDB 中写入 LineProtocol 格式的性能统计数据
+
 具体步骤如下：
 * 修改 `MyPerf4JPropFile` 配置文件
    - 配置 `metrics.exporter` 为 `http.influxdb`
