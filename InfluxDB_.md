@@ -6,7 +6,7 @@ MyPerf4J 默认支持使用 [InfluxDB](https://portal.influxdata.com/downloads) 
 具体步骤如下：
 * 修改 `MyPerf4JPropFile` 配置文件
    - 配置 `metrics.exporter` 为 `http.influxdb`
-   - 配置 `influxdb.host`、`influxdb.port` 等配置项
+   - 配置 `influxdb.host`、`influxdb.port`、`influxdb.database` 等配置项
 * InfluxDB
     * 安装 [InfluxDB](https://docs.influxdata.com/influxdb/v1.7/introduction/installation/)
     * 启动 [InfluxDB](https://docs.influxdata.com/influxdb/v1.7/introduction/getting-started/)
