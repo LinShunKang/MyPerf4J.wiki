@@ -15,7 +15,7 @@ Specific steps are as follows:
 
 ***
 
-### 3.x and before
+### 2.x and before
 
 * MyPerf4J writes metrics in LineProtocol format to the user-specified log file.
 * Read data from the log file via [Telegraf](https://portal.influxdata.com/downloads) and import it into InfluxDB.
