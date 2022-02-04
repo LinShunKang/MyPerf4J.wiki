@@ -7,9 +7,11 @@ Specific steps are as follows:
 * Modify `MyPerf4JPropFile` 
    - Configure `metrics.exporter=http.influxdb`
    - Configure `influxdb.host`、`influxdb.port`、`influxdb.database` etc.
-* InfluxDB
-  * Install [InfluxDB](https://docs.influxdata.com/influxdb/v1.6/introduction/installation/)
-  * Start [InfluxDB](https://docs.influxdata.com/influxdb/v1.6/introduction/getting-started/)
+* MyPerf4J supports both InfluxDB v1.x and v2.x:
+    * InfluxDB v1.x
+        * [install and start](https://docs.influxdata.com/influxdb/v1.8/introduction/install/)
+    * InfluxDB v2.x
+        * [install and start](https://docs.influxdata.com/influxdb/v2.1/install/)
 * [Next Step](https://github.com/ThinkpadNC5/MyPerf4J/wiki/Grafana)
 
 
@@ -21,8 +23,7 @@ Specific steps are as follows:
 * Read data from the log file via [Telegraf](https://portal.influxdata.com/downloads) and import it into InfluxDB.
 
 Specific steps are as follows:
-* Configure `MetricsProcessorType=2`
-* InfluxDB
-  * Install [InfluxDB](https://docs.influxdata.com/influxdb/v1.6/introduction/installation/)
-  * Start [InfluxDB](https://docs.influxdata.com/influxdb/v1.6/introduction/getting-started/)
+* Configure `MetricsProcessorType = 2`
+* InfluxDB v1.x
+   * [install and start](https://docs.influxdata.com/influxdb/v1.8/introduction/install/)
 * [Next Step](https://github.com/ThinkpadNC5/MyPerf4J/wiki/Telegraf)
