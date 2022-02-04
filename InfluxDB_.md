@@ -7,9 +7,11 @@ MyPerf4J 默认支持使用 [InfluxDB](https://portal.influxdata.com/downloads) 
 * 修改 `MyPerf4JPropFile` 配置文件
    - 配置 `metrics.exporter` 为 `http.influxdb`
    - 配置 `influxdb.host`、`influxdb.port`、`influxdb.database` 等配置项
-* InfluxDB
-    * 安装 [InfluxDB](https://docs.influxdata.com/influxdb/v1.7/introduction/installation/)
-    * 启动 [InfluxDB](https://docs.influxdata.com/influxdb/v1.7/introduction/getting-started/)
+* MyPerf4J 同时支持 InfluxDB v1.x 和 v2.x 的版本：
+    * InfluxDB v1.x
+        * [安装并启动](https://docs.influxdata.com/influxdb/v1.8/introduction/install/)
+    * InfluxDB v2.x
+        * [安装并启动](https://docs.influxdata.com/influxdb/v2.1/install/)
 * [下一步](https://github.com/LinShunKang/MyPerf4J/wiki/Grafana_)
 
 
@@ -21,7 +23,6 @@ MyPerf4J 默认支持使用 [InfluxDB](https://portal.influxdata.com/downloads) 
 
 具体步骤如下：
 * 修改 `MyPerf4JPropFile` 配置文件，把 `MetricsProcessorType` 配置为 2
-* InfluxDB
-    * 安装 [InfluxDB](https://docs.influxdata.com/influxdb/v1.7/introduction/installation/)
-    * 启动 [InfluxDB](https://docs.influxdata.com/influxdb/v1.7/introduction/getting-started/)
+* InfluxDB v1.x
+    * [安装并启动](https://docs.influxdata.com/influxdb/v1.8/introduction/install/)
 * [下一步](https://github.com/ThinkpadNC5/MyPerf4J/wiki/Telegraf_)
