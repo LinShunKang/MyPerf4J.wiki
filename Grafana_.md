@@ -1,7 +1,11 @@
 MyPerf4J 提供了以 InfluxDB 为数据源的 Grafana Dashboard:
-* [Method Dashboard](https://grafana.com/dashboards/7766)
-* [JVM Dashboard](https://grafana.com/dashboards/8787)
+* InfluxDB v1.x
+    * [Method Dashboard](https://grafana.com/dashboards/7766)
+    * [JVM Dashboard](https://grafana.com/dashboards/8787)
+* InfluxDB v2.x
+    * [Method Dashboard](https://grafana.com/grafana/dashboards/15672)
+    * [JVM Dashboard](https://grafana.com/grafana/dashboards/15671)
 
 具体步骤如下:
-* 安装 [Grafana](http://docs.grafana.org/installation/debian/)
-* 导入 [MyPerf4J Dashboards](http://docs.grafana.org/reference/export_import/)
+* 安装 [Grafana](https://grafana.com/docs/grafana/latest/installation/)
+* 导入 [Dashboards](https://grafana.com/docs/grafana/latest/dashboards/export-import/#import-dashboard)
